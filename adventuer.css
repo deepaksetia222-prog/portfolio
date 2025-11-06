@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+   
+}
+
+
+
+
+
+#cred{
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y:auto;
+    perspective: 10px;
+}
+#cred::-webkit-scrollbar {
+    display: none;  
+}
+.lets{
+    position: relative;
+    display: flex;
+    
+    height: 100%;
+    transform-style: preserve-3d;
+    justify-content: center;
+    align-items: center;
+        z-index: -1;
+
+}
+.first{
+    transform: translatez(-60px) scale(7);
+}
+.second{
+   
+     transform: translatez(-20px) scale(3);
+}
+
+
+
+.first,.second{
+    position:absolute;
+    height: 100%;
+    width: 100%;
+    
+  
+    object-fit: cover;
+}
+
+h1{
+    position: absolute;
+
+    transform: translateX(-50%);
+    top: 300px;
+    left: 50%;
+    font-size: 64px;
+    font-size: "Lato", sans-serif;
+    color: #f2f2f2;
+    letter-spacing: 5px;
+    text-shadow:2px 2px 4px rgba(0, 0, 0, 0.7);
+
+}
+section{
+    background-color: black;
+   color: antiquewhite;
+   padding: 5rem 0;
+}
+.one{
+    font-size: 30px;
+    padding-left: 50px;
+}
+
+.two{
+    background-image: url(scuba\ diving.jpg);
+}
+.three{
+    background-image: url(rock\ 2.jpeg);
+}
+.four{
+    background-image: url(433878.jpg);
+}
+.text{
+    font-size: 20px;
+    padding-left:40px ;
+    padding-right: 40px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    
+}
+.bg{
+    position:relative;
+    width: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0px 0px 10px black;
+    font-size: 40px;
+}
+

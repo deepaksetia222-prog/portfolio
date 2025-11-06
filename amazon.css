@@ -1,0 +1,68 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+ body{
+background-color: rgb(100, 233, 5);
+text-align:center ;
+}
+h1{
+margin-top: 40px;
+}
+.aro{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+
+}
+
+.game{
+    height: 310px;
+    width: 310px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+   
+    
+
+}
+
+.tic{
+    height: 100px;
+    width: 100px;
+    border: 1px,black,solid;
+    border-radius: 10px;
+    background-color: bisque;
+font-size: 20px;
+font-weight: bolder;
+color: black;
+    
+    
+    
+}
+
+#re{
+    height: 40px;
+    width: 100px;
+    background-color: black;
+    color: aliceblue;
+    margin-top: 50px;
+}
+.rs{
+    color: rgb(0, 0, 0);
+}
+.hide{
+    display: none;
+
+}
+.new{
+    height: 40px;
+    width: 100px;
+    background-color: black;
+    color: aliceblue;
+
+}
